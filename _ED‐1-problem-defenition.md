@@ -1,20 +1,6 @@
 |question|answers|objectives|functions|constraints|
 |--|--|--|--|--|
-|Budget of the Ganpati Visarjan Bot|Should be economically affordable|Yes|
-| What should be length of the machine?|
-|What should be width of the machine?|
-|What should be width of the machine?|
-|How much weight should the machine be able to bear?|
-|What should be status of the machine?|
-|how should the machine be functioning?|
-|What dimensions will the Ganapati be of?|
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-1 | Budget of the Ganpati Visarjan Bot | Should be economically affordable | Yes |   |  
--- | -- | -- | -- | -- | --
 2 | What should be length of the machine? | 25 inch |   |   | Yes
 3 | What should be width of the machine? | 20 inch |   |   | Yes
 4 | What should be width of the machine? | It should be easily carryable | Yes |   |  
