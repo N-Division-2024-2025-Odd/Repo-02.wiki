@@ -1,5 +1,10 @@
-|SL No.| Questions | Answers | Objective | Function | Constraint
-|-- | -- | -- | -- | -- |
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 |
+| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 |
+| Row 3, Column 1 | Row 3, Column 2 | Row 3, Column 3 |
+|SL No.| Questions | Answers | Objective | Function | Constraint |
+|----- |---------- | ------- |---------- |--------- |------------|
 |1 | Budget of the Ganpati Visarjan Bot | Should be economically affordable | Yes |   |  
 |2 | What should be length of the machine? | 25 inch |   |   | Yes
 |3 | What should be width of the machine? | 20 inch |   |   | Yes
