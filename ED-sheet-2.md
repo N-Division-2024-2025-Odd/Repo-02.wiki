@@ -16,8 +16,7 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 |Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
--- | -- | -- | -- | -- | --
-  |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | 
 1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging |
 3 | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm |
 4 | Transporting | Conveyor System | Wheeled platform | Flaoting Platform | Tracked vehicle |
