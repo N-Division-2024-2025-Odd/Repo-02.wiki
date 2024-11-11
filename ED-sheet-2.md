@@ -11,31 +11,16 @@
 5 | checking of weight of the idol | Emergency Stop
 
 
-  |   | CONCEPT DESIGN
--- | -- | --
-|Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
-  | ------  |----------   |----------   |---------   |--------|-------------|  
-1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging |
-3 | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm |
-4 | Transporting | Conveyor System | Wheeled platform | Flaoting Platform | Tracked vehicle |
-5 | on/off | digital connectivity | remote | switch | voice commands | 
-6 | Feedback Mechanism | LED Indicators | Audio Signals | LCD | Vibration Alerts |
-
-| Header 1     | Header 2     | Header 3     |
-|--------------|--------------|--------------|
-| Row 1, Cell 1| Row 1, Cell 2| Row 1, Cell 3|
-| Row 2, Cell 1| Row 2, Cell 2| Row 2, Cell 3|
-| Row 3, Cell 1| Row 3, Cell 2| Row 3, Cell 3|
 
   |   | CONCEPT DESIGN
 -- | -- | --
 |Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
   
-| 1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging|
-| 2 | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm|
-| 3 | Transporting | Conveyor System | Wheeled platform | Flaoting Platform | Tracked vehicle|
-|4 | on/off | digital connectivity | remote | switch | voice commands|
-|5 | Feedback Mechanism | LED Indicators | Audio Signals | LCD | Vibration Alerts|
+| 1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery         | Solar Charging|
+| 2 | Ganapati lifting | Gripper Mechanism  | electrical gripper  | chain mechanism | Mechanical arm|
+| 3 | Transporting     | Conveyor System        | Wheeled platform    | Flaoting Platform | Tracked vehicle|
+|4 | on/off            | digital connectivity          | remote              |  switch          | voice commands|
+|5 | Feedback Mechanism | LED Indicators    | Audio Signals       | LCD              | Vibration Alerts|
   |   |   |   |   |  
 
 <!--EndFragment-->
