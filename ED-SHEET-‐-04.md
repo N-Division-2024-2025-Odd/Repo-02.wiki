@@ -1,8 +1,5 @@
 
-![Screenshot 2024-11-11 101324](https://github.com/user-attachments/assets/0acd7098-e122-41c4-9fff-5b4ee8c23240)
-
-
-
+![Screenshot 2024-11-11 210635](https://github.com/user-attachments/assets/79cb5ae6-fb09-4cad-a83e-e8bacb713a7c)
 
 
 
