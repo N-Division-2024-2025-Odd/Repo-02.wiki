@@ -10,9 +10,7 @@
 4 | return of the bot for next idol | waterproof bot
 5 | checking of weight of the idol | Emergency Stop
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
   |   | CONCEPT DESIGN
 -- | -- | --
 Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
