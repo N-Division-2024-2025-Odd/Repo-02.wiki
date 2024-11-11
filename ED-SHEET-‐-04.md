@@ -14,8 +14,8 @@ Activity 3  : Interaction Details
 | Subsystem 1   | Subsystem 2    | Subsystem 3|
 |--------------|--------------|--------------|
 | Spatial     | Yes           | Yes         |   
-|Data        | no            | no          |     
-|Material    | no            | no          | 
+| Data        | no            | no          |     
+| Material    | no            | no          | 
 
 | Subsystem 1   | Subsystem 2    | Subsystem 3|
 |--------------|--------------|--------------|
@@ -24,10 +24,10 @@ Activity 3  : Interaction Details
 |Material | no | no | 
  
 
-|Subsystem 3 | Subsystem 1 | Subsystem 2 | 
+| Subsystem 3 | Subsystem 1 | Subsystem 2 | 
 |------------|-------------|-------------|
-|Spatial | Yes | no |  
-|Data | no | Yes| 
-|Material | no | no |  
+| Spatial | Yes | no |  
+| Data | no | Yes| 
+| Material | no | no |  
 
 
