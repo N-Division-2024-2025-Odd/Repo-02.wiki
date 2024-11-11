@@ -13,10 +13,10 @@ Activity 3  : Interaction Details
 
  
 |1|Subsystem 1 | Subsystem 2 | Subsystem 3 | 
-|------------|-------------|-------------|
-|Spatial     | Yes         | Yes |   
-|Data | no | no |     
-|Material | no | no | 
+|------------|---------------|-------------|
+|Spatial     | Yes           | Yes         |   
+|Data        | no            | no          |     
+|Material    | no            | no          | 
   
 
 
