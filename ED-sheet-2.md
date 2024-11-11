@@ -13,11 +13,11 @@
 
 |Serial No.| Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
 |----------|--------------|-----------|-----------|-----------|----------| 
-| 1  | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging 
-| 2  | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm 
-| 3  | Transporting | Conveyor System | Wheeled platform | FLOATING Platform | Tracked vehicle 
-| 4  | on/off | digital connectivity | remote | switch | voice commands 
-| 5  | Feedback Mechanism | LED Indicators | Audio Signals | LCD | Vibration Alerts
+| 1  | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging| 
+| 2  | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm |
+| 3  | Transporting | Conveyor System | Wheeled platform | FLOATING Platform | Tracked vehicle |
+| 4  | on/off | digital connectivity | remote | switch | voice commands |
+| 5  | Feedback Mechanism | LED Indicators | Audio Signals | LCD | Vibration Alerts|
 
 
 
