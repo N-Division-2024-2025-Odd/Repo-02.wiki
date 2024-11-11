@@ -34,10 +34,12 @@
 
 
 PROBLEM DEFINITION 1.1
+
                                                                                                                                                                                                                                            First and foremost the budget of the Ganapati Visarjan Bot should be economically affordable and aesthetically appealing. The status of the Visarjan Bot should be semi automatic, smooth functioning, and efficiency along with less time consumption should be ensured. The machine should be strong enough to bear the weight of the idol and should have attractive outlook. It should be easily manageable and operable by the user. The bot should be medium sized, should work efficiently without producing any waste or pollution.                                                                                                                                                                                                                                                        
 
 
 PROBLEM DEFINITION 1.2
+
                                                                                                                                                                                                                                                             Further, the budget of the Ganapati Visarjan Bot should be easily affordable i.e it's expense should be within 5,000 to 6,000 Rs/-.It's external appearance should be aesthetically pleasing with vibrant colours. The Bot should measure around 25 inches in length and 20 inches in width and should be semi-automatic. It should function smoothly ensuring the efficiency and less consumption of time. The machine should be strong and able to bear a weight of around 5 kilograms (idol weight).It should be spacious to place the idol of dimensions 10 inches to 20 inches approximately. The Bot should have a long ramp of length 25 inches assuring smooth visarjan of the idol.                                                                                                                                                                                                                                                                                                                                                                                  
 
 
