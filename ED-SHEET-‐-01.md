@@ -4,6 +4,7 @@
   |   |   |   |   |  
 -- | -- | -- | -- | -- | --
   | Questions | Answers | Objective | Function | Constraint
+|-- | -- | -- | -- | -- |
 1 | Budget of the Ganpati Visarjan Bot | Should be economically affordable | Yes |   |  
 2 | What should be length of the machine? | 25 inch |   |   | Yes
 3 | What should be width of the machine? | 20 inch |   |   | Yes
