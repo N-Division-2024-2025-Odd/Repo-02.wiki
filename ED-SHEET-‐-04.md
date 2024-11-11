@@ -7,9 +7,8 @@ SL. No. | Subsystem
 3 | visarjan unit
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+>
 Activity 3  : Interaction Details
 --
   |   |   |   |   |  
@@ -29,9 +28,3 @@ Spatial | Yes | no |   |   |  
 Data | no | Yes |   |   |  
 Material | no | no |   |   |  
 
-<!--EndFragment-->
-</body>
-</html>
-<!--EndFragment-->
-</body>
-</html>
