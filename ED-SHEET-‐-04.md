@@ -22,6 +22,19 @@ Activity 3  : Interaction Details
 |Spatial     | Yes | no |    
 |Data | Yes | Yes |    
 |Material | no | no | 
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Subsystem 3 | Subsystem 1 | Subsystem 2
+-- | -- | --
+Spatial | Yes | no
+Data | no | Yes
+Material | no | no
+
+<!--EndFragment-->
+</body>
+</html>
  
 
 | Subsystem 3 | Subsystem 1 | Subsystem 2 | 
