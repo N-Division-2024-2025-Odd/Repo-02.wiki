@@ -24,6 +24,8 @@ Activity 3  : Interaction Details
 |Spatial     | Yes | no |    
 |Data | Yes | Yes |    
 |Material | no | no | 
+
+
   
 |Subsystem 3 | Subsystem 1 | Subsystem 2 | 
 |------------|-------------|-------------|
