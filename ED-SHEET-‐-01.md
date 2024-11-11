@@ -1,9 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  |   |   |   |   |  
--- | -- | -- | -- | -- | --
-  |SL No.| Questions | Answers | Objective | Function | Constraint
+|SL No.| Questions | Answers | Objective | Function | Constraint
 |-- | -- | -- | -- | -- |
 |1 | Budget of the Ganpati Visarjan Bot | Should be economically affordable | Yes |   |  
 |2 | What should be length of the machine? | 25 inch |   |   | Yes
