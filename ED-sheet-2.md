@@ -13,7 +13,7 @@
 
 
   |   | CONCEPT DESIGN
--- | -- | --|--
+-- | -- | --
 |Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
   
 | 1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery         | Solar Charging|
