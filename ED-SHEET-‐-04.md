@@ -12,7 +12,7 @@ Activity 2.2  : Subsystem List
 Activity 3  : Interaction Details
 
  
-|1|Subsystem 1 | Subsystem 2 | Subsystem 3 | 
+|Subsystem 1 | Subsystem 2 | Subsystem 3 | 
 |------------|---------------|-------------|
 |Spatial     | Yes           | Yes         |   
 |Data        | no            | no          |     
