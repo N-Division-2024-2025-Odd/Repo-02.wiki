@@ -30,15 +30,7 @@ Activity 3  : Interaction Details
 | Data | no | Yes |
 | Material | no | no |
 
-<!--EndFragment-->
-</body>
-</html>
- 
 
-| Subsystem 3 | Subsystem 1 | Subsystem 2 | 
-|------------|-------------|-------------|
-| Spatial | Yes | no |  
-| Data | no | Yes| 
-| Material | no | no |  
+ 
 
 
