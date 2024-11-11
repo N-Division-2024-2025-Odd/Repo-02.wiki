@@ -4,6 +4,8 @@
 
 
 
+
+
 Activity 2.2  : Subsystem List
 
 |SL. No. | Subsystem|
@@ -11,6 +13,8 @@ Activity 2.2  : Subsystem List
 |1 | Carrying unit|
 |2 | Control unit|
 |3 | visarjan unit|
+
+
 
 
 Activity 3  : Interaction Details
