@@ -9,38 +9,19 @@
 3 | idol immersion | Water Splash Guard
 4 | return of the bot for next idol | waterproof bot
 5 | checking of weight of the idol | Emergency Stop
-
-
-
-  |   | CONCEPT DESIGN
--- | -- | --
-|Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
-  
-| 1 | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery         | Solar Charging|
-| 2 | Ganapati lifting | Gripper Mechanism  | electrical gripper  | chain mechanism | Mechanical arm|
-| 3 | Transporting     | Conveyor System        | Wheeled platform    | Flaoting Platform | Tracked vehicle|
-|4 | on/off            | digital connectivity          | remote              |  switch          | voice commands|
-|5 | Feedback Mechanism | LED Indicators    | Audio Signals       | LCD              | Vibration Alerts|
-  |   |   |   |   |  
-
 <!--EndFragment-->
 </body>
 </html>
 
+CONCEPT DESIGN 
+| Serial No. | Subfunctions         | Concept 1            | Concept 2            | Concept 3           | Concept 4          |
+|------------|----------------------|----------------------|----------------------|---------------------|--------------------|
+| 1          | Charge Mechanism     | Inductive Charging   | Swappable Batteries  | Battery             | Solar Charging     |
+| 2          | Ganapati Lifting     | Gripper Mechanism    | Electrical Gripper   | Rope Mechanism      | Mechanical Arm     |
+| 3          | Transporting         | Conveyor System      | Wheeled Platform     | Floating Platform   | Tracked Vehicle    |
+| 4          | On/Off               | Digital Connectivity | Remote               | Switch              | Voice Commands     |
+| 5          | Feedback Mechanism   | LCD Indicators       | Audio Signals        | LED                 | Vibration Alerts   |
 
-| Serial No.| Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
-|----------|--------------|-----------|-----------|-----------|----------| 
-| 1  | Charge Mechanism | Inductive Charging | Swappable Batteries | Battery | Solar Charging | 
-| 2  | Ganapati lifting | Gripper Mechanism | electrical gripper | chain mechanism | Mechanical arm |
-| 3  | Transporting | Conveyor System | Wheeled platform | FLOATING Platform | Tracked vehicle |
-| 4  | on/off | digital connectivity | remote | switch | voice commands |
-| 5  | Feedback Mechanism | LED Indicators | Audio Signals | LCD | Vibration Alerts |
-
-
-
-
-
- 
 ![MORPHOLOGICAL](https://github.com/user-attachments/assets/cd2b57b2-3c76-4452-9e49-741d1db97090)
 
 
