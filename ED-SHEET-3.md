@@ -45,7 +45,10 @@ JUSTIFICATIONS
 
 
 PICTURES OF SELECTED CONCEPTS
-![WhatsApp Image 2025-01-20 at 09 54 54_16df0f36](https://github.com/user-attachments/assets/84ad4a26-f40e-4b88-8398-88794666f4d9) ![WhatsApp Image 2025-01-20 at 09 54 55_3a9c1021](https://github.com/user-attachments/assets/571ec271-529c-4c53-98ed-f5af4d2c1acc)
+
+
+![WhatsApp Image 2025-01-20 at 09 54 54_16df0f36](https://github.com/user-attachments/assets/84ad4a26-f40e-4b88-8398-88794666f4d9) 
+![WhatsApp Image 2025-01-20 at 09 54 55_3a9c1021](https://github.com/user-attachments/assets/571ec271-529c-4c53-98ed-f5af4d2c1acc)
 ![WhatsApp Image 2025-01-20 at 09 54 55_11f3b930](https://github.com/user-attachments/assets/e810c211-f66b-4852-8c66-3c6a3ade95ef)
 ![WhatsApp Image 2025-01-20 at 09 54 56_4d92f284](https://github.com/user-attachments/assets/77073081-0727-4c47-bf19-7823c1ab5de8)
 
