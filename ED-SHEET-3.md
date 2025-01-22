@@ -41,6 +41,9 @@ JUSTIFICATIONS
 |                 | Portability             | -1                   | Not easy to port from one place to another. |                                                                       |
 |                 | Use of Standard Parts   | +2                   | It has every standard part used in it. |                                                                       |
 |                 | Cost                    | -2                   | A very costly design, making it not a better option to choose. |                                                    |
+
+
+
 PICTURES OF SELECTED CONCEPTS
 ![WhatsApp Image 2025-01-20 at 09 54 54_16df0f36](https://github.com/user-attachments/assets/84ad4a26-f40e-4b88-8398-88794666f4d9) ![WhatsApp Image 2025-01-20 at 09 54 55_3a9c1021](https://github.com/user-attachments/assets/571ec271-529c-4c53-98ed-f5af4d2c1acc)
 ![WhatsApp Image 2025-01-20 at 09 54 55_11f3b930](https://github.com/user-attachments/assets/e810c211-f66b-4852-8c66-3c6a3ade95ef)
